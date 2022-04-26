@@ -10,7 +10,7 @@
 
 ## Получение образа операционной системы
 
-Для начала необходимо [загрузить](https://download.friendlyarm.com/nanopineo) оригинальный образ системы.
+Для начала необходимо [загрузить](https://download.friendlyelec.com/nanopineo) оригинальный образ системы.
 Содержание архива приведено в таблице 1.
 
 | Файлы изображений   |     Описание      |
@@ -79,4 +79,4 @@ $ Last login: Wed Jul 20 09:41:53 2016
 $ root@FriendlyARM:~#
 ```
 
-Более подробную информацию можно получить на [FriendlyArm-Wiki | Раздел 6.2](http://wiki.friendlyarm.com/wiki/index.php/NanoPi_NEO#System_Login)
+Более подробную информацию можно получить на [FriendlyArm-Wiki | Раздел 6.2](https://wiki.friendlyelec.com/wiki/index.php/NanoPi_NEO#System_Login)
